@@ -83,14 +83,15 @@
       pointer-events: none;
     } */
 
-    .bear{
+    .bear {
       position: absolute;
       right: -46px;
       top: 70px;
-      width: clamp(90px, 30vw, 160px);
+      /* width: clamp(90px, 30vw, 90px); */
+      width: 50px;
       z-index: 3;
       pointer-events: none;
-      filter: drop-shadow(0 18px 22px rgba(0,0,0,0.18));
+      filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.18));
     }
 
     .card {
@@ -124,7 +125,7 @@
 
     /* BLOCO DO EVENTO */
     .event {
-      text-align: center;
+      text-align: left;
       margin-bottom: 14px;
       padding: 12px;
       border-radius: 16px;
@@ -258,9 +259,9 @@
     /* 🔽 SUA ALTERAÇÃO (urso maior no mobile) */
     @media (max-width: 420px) {
       .bear {
-        right: -30px;
-        top: 18px;
-        width: 170px;
+        right: 12px;
+        top: 61px;
+        width: 135px;
       }
     }
   </style>
@@ -273,9 +274,10 @@
 
 
       <main class="card">
+        <img class="bear" src="urso-baloes.png" alt="Urso com balões">
         <div class="title">Chá Revelação</div>
         <div class="subtitle">Confirmação de presença</div>
-        <img class="bear" src="urso-baloes.png" alt="Urso com balões">
+
         <div class="event">
           <div class="names">Luísa ou José</div>
           <div class="line">Sexta, 17 de julho às 19:00h</div>
@@ -287,7 +289,7 @@
           <div class="field">
             <input id="nome" placeholder="nome e sobrenome" required>
           </div>
-<!-- 
+          <!-- 
           <div class="field">
             <input id="email" type="email" placeholder="e-mail" required>
           </div> -->
